@@ -9,7 +9,7 @@ networks:
 
 services:
   router:
-    image: ghcr.io/itzg/mc-router:1.56.5
+    image: ghcr.io/itzg/mc-router:1.57.1
     restart: unless-stopped
     environment:
       MAPPING: |
