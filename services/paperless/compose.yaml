@@ -173,7 +173,7 @@ services:
 
   # tika service that paperless uses for document text extraction
   tika:
-    image: docker.io/apache/tika:3.3.3.0
+    image: docker.io/apache/tika:3.4.0.0
     container_name: tika
     restart: unless-stopped
     environment:
