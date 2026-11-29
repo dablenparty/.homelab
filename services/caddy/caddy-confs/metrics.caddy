@@ -28,6 +28,10 @@ handle @bbg {
   handle_path /v1/mc/craftoria {
     import metrics-http craftoria-mc-server:19565
   }
+
+  handle_path /v1/mc/cobblemon {
+    import metrics-http cobblemon-mc-server:19565
+  }
 }
 
 @fangbox host fangbox-metrics.{$BASE_DOMAIN}
