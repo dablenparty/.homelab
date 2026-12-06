@@ -21,7 +21,7 @@ x-forgejo-server: &base-forgejo-server
       - /etc/localtime:/etc/localtime:ro
 
 x-forgejo-runner: &base-forgejo-runner
-    image: code.forgejo.org/forgejo/runner:13.2.2
+    image: code.forgejo.org/forgejo/runner:13.3.0
     networks:
       - forgejo-net
     volumes:
